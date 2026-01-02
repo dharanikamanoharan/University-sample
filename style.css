@@ -1,0 +1,20 @@
+body{
+    /* background-image: url("university.jpg"); */
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    
+}
+.universityimg{
+    height: 800px;
+    width: 100%;
+}
+#imgheading{
+    position: relative;
+    bottom: 600px;
+    /* margin-left: 500px;  */
+    letter-spacing: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+.missionsec{
+    background-color: aliceblue;
+}
